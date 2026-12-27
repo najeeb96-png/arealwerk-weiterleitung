@@ -1,0 +1,2 @@
+# arealwerk-weiterleitung
+index.html
